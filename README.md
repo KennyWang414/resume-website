@@ -1,5 +1,8 @@
 # Wang Gaoyang (Kenny) — Resume Website
 
+**▶ Static resume page: [kennywang414.github.io/resume-website](https://kennywang414.github.io/resume-website/)**
+**▶ Interactive Streamlit version: [kenny-wang-resume.streamlit.app](https://kenny-wang-resume.streamlit.app)**
+
 My resume built two ways: a static HTML page and an interactive Streamlit app.
 
 ## Contents
